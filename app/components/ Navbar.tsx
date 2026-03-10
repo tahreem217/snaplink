@@ -16,7 +16,7 @@ const Navbar = () => {
      <nav className="bg-amber-950 text-white px-4 h-[60px] flex items-center justify-between relative z-50">
 
        <Link href="/" className={`font-bold text-2xl md:text-3xl ${poppins.className}`}>
-        BitLinks
+       SnapLinks
       </Link>
 
        <button

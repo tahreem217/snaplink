@@ -18,7 +18,7 @@ const About = () => {
             More Than Just A Link.
           </h1>
           <p className="text-lg md:text-xl text-amber-100 max-w-2xl mx-auto leading-relaxed">
-            BitLinks was built for the modern web—where long, messy URLs don't belong. 
+        SnapLinks was built for the modern web—where long, messy URLs don't belong. 
             We turn your digital clutter into clean, trackable, and powerful shortcuts.
           </p>
         </div>
